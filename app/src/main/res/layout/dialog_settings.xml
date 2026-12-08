@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="4dp"
+        android:paddingTop="10dp"
+        android:paddingRight="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.1"
+            android:text="@string/settings_model"
+            android:textColor="@color/ink_dark"
+            android:textSize="12sp" />
+
+        <RadioGroup
+            android:id="@+id/model_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/model_a903"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/red"
+                android:text="@string/settings_model_a903"
+                android:textColor="@color/ink_dark"
+                android:textSize="13sp" />
+
+            <RadioButton
+                android:id="@+id/model_a907"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/red"
+                android:text="@string/settings_model_a907"
+                android:textColor="@color/ink_dark"
+                android:textSize="13sp" />
+
+            <RadioButton
+                android:id="@+id/model_a705"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/red"
+                android:text="@string/settings_model_a705"
+                android:textColor="@color/ink_dark"
+                android:textSize="13sp" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/settings_model_hint"
+            android:textColor="@color/ink_soft"
+            android:textSize="11sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="4dp"
+            android:background="@color/body_edge" />
+
+        <CheckBox
+            android:id="@+id/settings_repeat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/red"
+            android:text="@string/settings_repeat"
+            android:textColor="@color/ink_dark"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/settings_repeat_hint"
+            android:textColor="@color/ink_soft"
+            android:textSize="11sp" />
+
+        <CheckBox
+            android:id="@+id/settings_haptics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:buttonTint="@color/red"
+            android:text="@string/settings_haptics"
+            android:textColor="@color/ink_dark"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/settings_carrier_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="2dp"
+            android:textColor="@color/ink_soft"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/settings_send_state"
+            style="@style/Widget.Sharp.Button"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/settings_send_status"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/settings_diagnose_horizontal"
+            style="@style/Widget.Sharp.Button"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/settings_diagnose_horizontal"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/settings_help"
+            style="@style/Widget.Sharp.Button"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/settings_help"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/settings_about"
+            style="@style/Widget.Sharp.Button"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/settings_about"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/settings_licenses"
+            style="@style/Widget.Sharp.Button"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/settings_licenses"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

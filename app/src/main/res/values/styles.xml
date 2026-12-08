@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SharpAc" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cream_bg</item>
+        <item name="android:statusBarColor">@color/cream_bg</item>
+        <item name="android:navigationBarColor">@color/cream_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="colorAccent">@color/red</item>
+        <item name="android:colorAccent">@color/red</item>
+        <item name="colorPrimary">@color/cream_bg</item>
+        <item name="colorPrimaryDark">@color/cream_bg</item>
+        <item name="android:textColorPrimary">@color/ink_dark</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="alertDialogTheme">@style/Theme.SharpAc.Dialog</item>
+        <item name="dialogTheme">@style/Theme.SharpAc.Dialog</item>
+    </style>
+
+    <style name="Theme.SharpAc.Dialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="colorAccent">@color/red</item>
+        <item name="android:colorAccent">@color/red</item>
+        <item name="android:textColorPrimary">@color/ink_dark</item>
+        <item name="android:textColorSecondary">@color/ink_soft</item>
+        <item name="colorBackgroundFloating">@color/dialog_bg</item>
+        <item name="android:colorBackgroundFloating">@color/dialog_bg</item>
+    </style>
+
+    <style name="TextAppearance.Sharp.Label" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Sharp.TinyLabel" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor">@color/ink_soft</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Sharp.Button" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="Widget.Sharp.Button" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_cream</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Widget.Sharp.IconButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/btn_cream</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.Sharp.PowerButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/btn_power</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:tint">@color/red</item>
+    </style>
+
+    <style name="Widget.Sharp.PinholeButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:tint">@color/ink_soft</item>
+    </style>
+
+    <style name="Widget.Sharp.DialogButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

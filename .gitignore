@@ -1,0 +1,46 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK/AAB hasil build, kecuali APK rilis di dist/
+*.apk
+*.aab
+*.ap_
+!dist/*.apk
+
+# Konfigurasi lokal (path SDK, mesin pengembang)
+local.properties
+local.properties.*
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.navigation/
+
+# Kotlin
+.kotlin/
+
+# Log, profil, dan berkas sementara
+*.log
+*.hprof
+*.swp
+*~
+
+# Keystore dan rahasia
+*.jks
+*.keystore
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Catatan sesi lokal
+opencode.txt

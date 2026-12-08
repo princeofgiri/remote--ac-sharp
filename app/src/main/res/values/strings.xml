@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sharp AC Remote</string>
+    <string name="app_tagline">REMOTE INFRAMERAH</string>
+
+    <string name="btn_comfort">Comfort</string>
+    <string name="btn_power">Daya</string>
+    <string name="btn_baby">Mode bayi</string>
+    <string name="btn_jet">JET</string>
+    <string name="btn_ion">Ion</string>
+    <string name="btn_temp_up">Naikkan suhu</string>
+    <string name="btn_temp_down">Turunkan suhu</string>
+    <string name="btn_mode">Mode</string>
+    <string name="btn_mode_desc">Ganti mode operasi. Tekan lama untuk memilih langsung.</string>
+    <string name="btn_dry">Mode kering (Dry)</string>
+    <string name="btn_fan">Kecepatan kipas</string>
+    <string name="btn_fan_desc">Ganti kecepatan kipas. Tekan lama untuk memilih langsung.</string>
+    <string name="btn_swing">Ayunan otomatis</string>
+    <string name="btn_swing_label">SWING</string>
+    <string name="btn_airflow">Atur arah aliran udara kiri–kanan</string>
+    <string name="btn_airflow_label">AIR\nDIRECTION</string>
+    <string name="btn_timer_on">Timer nyala</string>
+    <string name="btn_timer_off">Timer mati</string>
+    <string name="btn_clean">CLEAN</string>
+    <string name="btn_cancel">CANCEL</string>
+    <string name="btn_display">DISPLAY</string>
+    <string name="btn_reset">RESET</string>
+    <string name="btn_settings">Pengaturan</string>
+
+    <string name="lcd_mode">MODE</string>
+    <string name="lcd_temp">TEMP.</string>
+    <string name="lcd_fan">FAN</string>
+    <string name="lcd_timer">TIMER</string>
+    <string name="lcd_swing">SWING</string>
+
+    <string name="brand_tagline">PLASMA CLUSTER</string>
+    <string name="brand_sharp">SHARP</string>
+    <string name="brand_ac">AIR CONDITIONER</string>
+    <string name="unofficial">Aplikasi tidak resmi. Tidak berafiliasi dengan Sharp Corporation.</string>
+
+    <string name="mode_auto">Auto</string>
+    <string name="mode_cool">Cool</string>
+    <string name="mode_dry">Dry</string>
+    <string name="mode_heat">Heat</string>
+    <string name="mode_fan">Fan</string>
+
+    <string name="fan_auto">Auto</string>
+    <string name="fan_low">Low</string>
+    <string name="fan_medium">Med</string>
+    <string name="fan_high">High</string>
+    <string name="fan_max">Max</string>
+
+    <string name="swing_off">Diam</string>
+    <string name="swing_auto">Auto swing</string>
+    <string name="swing_highest">Paling atas (0°)</string>
+    <string name="swing_middle">Tengah (30°)</string>
+    <string name="swing_low">Bawah (45°)</string>
+    <string name="swing_coanda">Coanda (paling bawah)</string>
+
+    <string name="swing_h_off">Diam</string>
+    <string name="swing_h_left">Kiri</string>
+    <string name="swing_h_middle">Tengah</string>
+    <string name="swing_h_right">Kanan</string>
+    <string name="swing_h_auto">Ayun kiri–kanan</string>
+
+    <string name="timer_on">Menyalakan</string>
+    <string name="timer_off">Mematikan</string>
+    <string name="timer_none">Timer nonaktif</string>
+    <string name="timer_value">%1$s %2$s</string>
+
+    <string name="dialog_timer_title_on">Timer menyalakan AC</string>
+    <string name="dialog_timer_title_off">Timer mematikan AC</string>
+    <string name="dialog_timer_hint">AC akan %1$s secara otomatis. Timer Sharp memakai kelipatan 30 menit, maksimum 12 jam. Timer sebelumnya akan diganti.</string>
+    <string name="dialog_timer_on_verb">menyala</string>
+    <string name="dialog_timer_off_verb">mati</string>
+    <string name="dialog_timer_hours">Jam</string>
+    <string name="dialog_timer_minutes">Menit</string>
+    <string name="dialog_timer_set">Setel</string>
+    <string name="dialog_timer_clear">Matikan timer</string>
+    <string name="cancel">Batal</string>
+
+    <string name="dialog_mode_title">Pilih mode</string>
+    <string name="dialog_fan_title">Pilih kecepatan kipas</string>
+    <string name="dialog_swing_v_title">Arah aliran udara atas–bawah</string>
+    <string name="dialog_swing_v_hint">Posisi tetap akan menghentikan ayunan vertikal. Coanda hanya tersedia pada model A907 di mode Heat.</string>
+    <string name="dialog_airflow_title">Arah aliran udara kiri–kanan</string>
+    <string name="dialog_airflow_hint">Pilih posisi louver horizontal. Pilihan Ayun membuat louver bergerak otomatis ke kiri dan kanan; Diam menghentikannya di posisi terakhir.</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_model">Model protokol AC</string>
+    <string name="settings_model_hint">Remote CRMC-A901JBEZ (pengganti CRMC-A903JBEZ) memakai protokol A903, jadi biarkan A903 dipilih. Jika tombol tidak direspons, coba A907 (Auto/Heat) atau A705 (protokol lama).</string>
+    <string name="settings_model_a903">A903 — Cool / Dry / Fan (disarankan)</string>
+    <string name="settings_model_a907">A907 — Auto / Cool / Dry / Heat</string>
+    <string name="settings_model_a705">A705 — Cool / Dry / Fan (lama)</string>
+    <string name="settings_repeat">Kirim kode dua kali</string>
+    <string name="settings_repeat_hint">Gunakan jika AC kadang tidak menerima perintah. Setiap tekan mengirim dua frame dengan jeda.</string>
+    <string name="settings_haptics">Getaran saat tombol ditekan</string>
+    <string name="settings_help">Panduan &amp; informasi</string>
+    <string name="settings_about">Tentang aplikasi</string>
+    <string name="settings_licenses">Lisensi pihak ketiga</string>
+    <string name="licenses_title">Lisensi pihak ketiga</string>
+    <string name="licenses_read_error">Gagal membaca berkas lisensi: %1$s</string>
+    <string name="settings_close">Tutup</string>
+    <string name="settings_send_status">Kirim ulang status</string>
+    <string name="settings_carrier_ok">IR blaster terdeteksi, 38 kHz didukung.</string>
+    <string name="settings_carrier_unknown">IR blaster terdeteksi, dukungan 38 kHz belum bisa dipastikan.</string>
+    <string name="settings_carrier_bad">IR blaster tidak melaporkan dukungan 38 kHz. Kode mungkin tidak terkirim.</string>
+
+    <string name="settings_diagnose_horizontal">Uji arah kiri–kanan (diagnostik)</string>
+    <string name="diagnose_title">Uji arah kiri–kanan</string>
+    <string name="diagnose_hint">Nyalakan AC dan arahkan ponsel ke unit. Tekan H1–H8 satu per satu, atau gunakan Sapu otomatis untuk mengirim semuanya dengan jeda 4 detik. Setiap tombol mengirim status Cool 25°C dan menyalakan AC. Pada unit uji dengan remote CRMC-A901JBEZ, semua kode H1–H8 menggerakkan louver; diagnostik ini berguna bila unit Sharp Anda tidak merespons.</string>
+    <string name="diagnose_candidate">%1$s · %2$s · 0x%3$X · cmd 0x%4$02X</string>
+    <string name="diagnose_sent">%1$s dikirim. Perhatikan louver kiri–kanan.</string>
+    <string name="diagnose_status_placeholder">Belum ada kode yang diuji.</string>
+    <string name="diagnose_sweep">Sapu otomatis H1–H8</string>
+    <string name="diagnose_sweep_repeat">Ulangi sapuan</string>
+    <string name="diagnose_sweep_sending">Mengirim %1$s (%2$d/%3$d)…</string>
+    <string name="diagnose_sweep_done">Sapuan selesai. Kode mana yang menggerakkan louver? Tekan Ulangi sapuan untuk mencoba lagi.</string>
+
+    <string name="help_title">Panduan &amp; informasi</string>
+    <string name="help_text">CARA PAKAI\n\n1. Arahkan bagian atas ponsel (lubang IR blaster) ke penerima di unit AC, jarak 1–5 meter.\n2. Tekan tombol Daya. Jika AC tidak merespons, buka Pengaturan dan coba model protokol lain (A903, A907, A705).\n3. Nyalakan opsi “Kirim kode dua kali” jika perintah kadang terlewat.\n4. Timer mengikuti timer bawaan AC, bukan timer di ponsel.\n\nTOMBOL\n• Comfort / Baby: preset praktis (bukan kode khusus remote asli). Comfort = Cool 25°C, fan Auto, swing Auto, Ion aktif. Baby = Cool 27°C, fan Low, aliran udara ke atas, Ion aktif.\n• JET: turbo, fan maksimum. Tekan lagi untuk kembali.\n• Ion: Plasma Cluster.\n• D / Fan / Mode: mode Dry, kecepatan kipas, dan siklus mode. Tekan lama Mode/Fan untuk memilih langsung.\n• SWING: ayunan otomatis atas–bawah (nyala/mati). Tekan lama untuk memilih posisi tetap.\n• AIR DIRECTION: pilihan arah kiri–kanan (Kiri, Tengah, Kanan, Ayun kiri–kanan, Diam). Tekan lama untuk menyalakan/mematikan ayunan kiri–kanan.\n• Timer ikon jam: timer nyala dan timer mati.\n• CLEAN: mode pembersihan Sharp.\n• CANCEL: membatalkan timer dan turbo.\n• DISPLAY: lampu layar AC (pada A907 bit ini berfungsi sebagai Econo).\n• RESET: mengembalikan status di aplikasi, tidak mengirim kode ke AC.\n\nTROUBLESHOOTING\n• Pastikan ponsel benar-benar punya IR blaster. Tidak semua ponsel memilikinya.\n• Lepas casing tebal yang menutupi lubang IR.\n• Jika hanya daya yang bekerja tetapi fungsi lain tidak, ganti model protokol dan coba lagi.\n• Jika louver kiri–kanan tidak bergerak, pastikan model A903 dipilih, lalu buka Pengaturan → Uji arah kiri–kanan. Encoding horizontal sudah terverifikasi pada remote CRMC-A901JBEZ; kode H1–H8 dapat dipakai untuk memeriksa unit lain.\n• Remote Sharp mengirim seluruh status setiap kali tombol ditekan; jangan menutupi pemancar saat proses pengiriman (sekitar 0,25 detik).\n\nProtokol Sharp AC diimplementasikan ulang dari proyek open-source IRremoteESP8266 (GNU LGPL-2.1), dengan test vector dari proyek tersebut. Teks lisensi lengkap tersedia di Pengaturan → Lisensi pihak ketiga. Aplikasi ini tidak resmi dan tidak berafiliasi dengan Sharp Corporation.</string>
+
+    <string name="about_title">Tentang</string>
+    <string name="about_text">Sharp AC Remote %1$s\n\nRemote inframerah tidak resmi untuk AC Sharp Plasma Cluster. Dibuat untuk penggunaan pribadi.\n\n• Remote acuan: CRMC-A901JBEZ (pengganti CRMC-A903JBEZ), protokol A903.\n• Arah kiri–kanan telah diuji dan berfungsi pada unit dengan remote tersebut.\n• Protokol: Sharp AC 13 byte, 38 kHz, berdasarkan IRremoteESP8266 (GNU LGPL-2.1).\n• Font LCD: DSEG oleh keshikan (SIL Open Font License 1.1).\n• Ikon: dibuat khusus untuk aplikasi ini.
+• Lisensi lengkap: Pengaturan → Lisensi pihak ketiga.\n\nTidak berafiliasi dengan Sharp Corporation. SHARP dan Plasma Cluster adalah merek milik pemegang haknya.</string>
+
+    <string name="ir_unavailable_title">IR blaster tidak tersedia</string>
+    <string name="ir_unavailable_text">Ponsel ini tidak memiliki pemancar inframerah (IR blaster), atau fitur tersebut tidak diekspos ke aplikasi. Aplikasi tetap bisa menyimpan status, tetapi perintah tidak akan sampai ke AC. Gunakan ponsel dengan IR blaster untuk mengendalikan AC.</string>
+    <string name="ir_error">Gagal mengirim sinyal IR: %1$s</string>
+    <string name="ir_sent">Sinyal IR terkirim</string>
+    <string name="ir_carrier_warning">Frekuensi 38 kHz tidak dilaporkan didukung perangkat. Tetap dicoba.</string>
+    <string name="ir_carrier_warning_title">Peringatan IR</string>
+
+    <string name="confirm_reset_title">Reset status remote?</string>
+    <string name="confirm_reset_message">Status di aplikasi akan kembali ke awal (mati, Cool 25°C, fan Auto). Kode IR tidak dikirim, jadi AC tidak berubah. Gunakan tombol Daya untuk menyamakan status.</string>
+    <string name="confirm_reset_yes">Reset</string>
+    <string name="reset_done">Status aplikasi direset</string>
+
+    <string name="welcome_title">Selamat datang</string>
+    <string name="welcome_message">Remote IR untuk AC Sharp Plasma Cluster.\n\n• Arahkan lubang IR di ponsel ke AC.\n• Tekan Daya untuk mulai.\n• Jika tidak ada respons, pilih model A907 atau A705 di Pengaturan.\n\nAplikasi tidak resmi, bukan produk Sharp.</string>
+    <string name="welcome_ok">Mengerti</string>
+    <string name="welcome_help">Buka panduan</string>
+
+    <string name="toast_power_on">AC dinyalakan</string>
+    <string name="toast_power_off">AC dimatikan</string>
+    <string name="toast_temp_min">Suhu minimum 15°C</string>
+    <string name="toast_temp_max">Suhu maksimum 30°C</string>
+    <string name="toast_temp_unavailable">Suhu tidak dapat diatur pada mode ini</string>
+    <string name="toast_comfort">Comfort: Cool 25°C, fan Auto, swing Auto, Ion aktif</string>
+    <string name="toast_baby">Baby: Cool 27°C, fan Low, aliran udara ke atas, Ion aktif</string>
+    <string name="toast_timer_on_set">AC akan menyala dalam %1$s</string>
+    <string name="toast_timer_off_set">AC akan mati dalam %1$s</string>
+    <string name="toast_timer_cleared">Timer dibatalkan</string>
+    <string name="toast_nothing_to_cancel">Tidak ada timer atau turbo yang aktif</string>
+    <string name="toast_clean_on">Mode Clean dikirim. AC beroperasi dalam mode Dry.</string>
+    <string name="toast_clean_off">Mode Clean selesai</string>
+    <string name="toast_model_changed">Model protokol: %1$s</string>
+    <string name="toast_settings_saved">Pengaturan disimpan</string>
+    <string name="toast_jet_on">JET aktif: kipas maksimum</string>
+    <string name="toast_jet_off">JET dimatikan</string>
+    <string name="toast_ion_on">Plasma Cluster (Ion) aktif</string>
+    <string name="toast_ion_off">Plasma Cluster (Ion) dimatikan</string>
+    <string name="toast_swing_on">Ayunan atas–bawah aktif</string>
+    <string name="toast_swing_off">Ayunan atas–bawah dihentikan</string>
+    <string name="toast_swing_v_set">Arah atas–bawah: %1$s</string>
+    <string name="toast_airflow_set">Arah kiri–kanan: %1$s</string>
+    <string name="toast_swing_h_on">Ayunan kiri–kanan aktif</string>
+    <string name="toast_swing_h_off">Ayunan kiri–kanan dihentikan</string>
+    <string name="toast_display_on">Lampu layar AC dinyalakan</string>
+    <string name="toast_display_off">Lampu layar AC dimatikan</string>
+    <string name="toast_econo_on">Mode Econo aktif</string>
+    <string name="toast_econo_off">Mode Econo dimatikan</string>
+    <string name="toast_mode_set">Mode: %1$s</string>
+    <string name="toast_fan_set">Kecepatan kipas: %1$s</string>
+    <string name="toast_state_sent">Status saat ini dikirim ke AC</string>
+    <string name="footer_model_format">PROTOKOL %1$s · 38 kHz · IR</string>
+    <string name="hours_only">%1$d jam</string>
+    <string name="minutes_only">%1$d menit</string>
+
+    <string name="state_on">Menyala</string>
+    <string name="state_off">Mati</string>
+    <string name="state_clean">Clean</string>
+    <string name="state_turbo">Turbo</string>
+    <string name="state_ion">Ion</string>
+    <string name="state_swing">Swing</string>
+    <string name="state_display">Display</string>
+    <string name="state_econo">Econo</string>
+
+    <string name="lcd_off">OFF</string>
+    <string name="lcd_no_temp">--</string>
+    <string name="lcd_fan_prefix">FAN</string>
+    <string name="lcd_timer_prefix">TIMER</string>
+    <string name="lcd_sending">IR</string>
+
+    <string name="model_a903">A903</string>
+    <string name="model_a907">A907</string>
+    <string name="model_a705">A705</string>
+
+    <string name="cd_lcd_display">Layar status AC: %1$s</string>
+    <string name="cd_led_sending">Sedang mengirim inframerah</string>
+
+    <string name="hours_minutes">%1$d jam %2$02d menit</string>
+</resources>

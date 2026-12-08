@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_bg">#E9E1D2</color>
+    <color name="cream_bg_light">#F3ECDF</color>
+    <color name="cream_bg_dark">#DDD2BF</color>
+    <color name="body_light">#FBF6EA</color>
+    <color name="body_mid">#F4EDDE</color>
+    <color name="body_edge">#C9BCA5</color>
+    <color name="body_edge_dark">#AFA28B</color>
+
+    <color name="ink">#5B6878</color>
+    <color name="ink_soft">#7E8A97</color>
+    <color name="ink_dark">#3B4856</color>
+    <color name="ink_faint">#A5ADB5</color>
+
+    <color name="red">#B7392F</color>
+    <color name="red_dark">#8C2922</color>
+    <color name="red_soft">#E8BDB7</color>
+
+    <color name="button_face_top">#FFFCF4</color>
+    <color name="button_face_bottom">#EEE6D6</color>
+    <color name="button_face_pressed_top">#E8DFCE</color>
+    <color name="button_face_pressed_bottom">#DCD2C0</color>
+    <color name="button_edge">#C7BBA6</color>
+    <color name="button_shadow">#B7A993</color>
+    <color name="button_active">#B7392F</color>
+
+    <color name="lcd_bezel_light">#E8DFCE</color>
+    <color name="lcd_bezel_dark">#C9BDA9</color>
+    <color name="lcd_glass_top">#B5BDAA</color>
+    <color name="lcd_glass_bottom">#8D9881</color>
+    <color name="lcd_glass_edge">#6F7A69</color>
+    <color name="lcd_ink">#303B31</color>
+    <color name="lcd_ink_soft">#4E5A4C</color>
+    <color name="lcd_ink_dim">#727C6D</color>
+    <color name="lcd_highlight">#40FFFFFF</color>
+
+    <color name="led_on">#D55445</color>
+    <color name="led_off">#8E8372</color>
+    <color name="error">#9C342B</color>
+    <color name="warning_bg">#F2D9CF</color>
+    <color name="warning_ink">#7D2D26</color>
+
+    <color name="dialog_bg">#FBF6EA</color>
+    <color name="launcher_bg">#5B6878</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
